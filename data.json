@@ -1,0 +1,26 @@
+[
+    {
+        "symptoms": ["cough", "cold"],
+        "condition": "Common Cold",
+        "remedies": ["Ginger tea, steam inhalation, turmeric milk."],
+        "warning": "Consult doctor if symptoms last more than 5 days."
+    },
+    {
+        "symptoms": ["headache"],
+        "condition": "Possible Stress or Dehydration",
+        "remedies":["Drink water, take rest, avoid screen."],
+        "warning": "Consult doctor if headaches are frequent."
+    },
+    {
+        "symptoms": ["stomach", "pain"],
+        "condition": "Possible Gastric Issue",
+        "remedies": ["Cumin water, buttermilk, light food."],
+        "warning": "Consult doctor if pain persists."
+    },
+    {
+        "symptoms":["bodypains"],
+        "condition":"Having fever symptoms",
+        "remedies":["hotwater,coconut water,fruits."],
+        "warning":"dont get overtensed consult doctor if it feels same for longer time."
+    }
+]
